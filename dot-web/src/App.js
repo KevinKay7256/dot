@@ -7,9 +7,9 @@ function App() {
         <img src="" alt=""/>
         <h1>Direct Office Technologies</h1>
         <nav>
-          <a href="#services">Services</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact Us</a>
+          <a >Services</a>
+          <a >About</a>
+          <a >Contact Us</a>
         </nav>
       </header>
 
